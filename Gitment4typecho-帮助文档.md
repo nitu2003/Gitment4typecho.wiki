@@ -1,4 +1,4 @@
-# Gitment4typecho 帮助文档 - Taskeren
+作者：Taskeren
 ## Github OAuth Application 注册
 1. 进入[APP新建页面](https://github.com/settings/applications/new)。
 2. 随便填入一个名字到 Application name，这会显示在登陆时登陆的机构名称。
