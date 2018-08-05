@@ -17,3 +17,6 @@
 6. 在 `repo` 中填入用于存储评论的项目名称。如果没有可以新建一个，不需要任何东西，只要保证能用 Issue。
 7. 在 `client id` 和 `client secret` 中填入 *Github OAuth Application 注册* 中的 `Client ID` 和 `Client Secret`。
 8. 如果您使用的是自定义的主题，请确认您的评论所在的 DIV 的 id 为 `comments`，否则您需要在 `原评论元素` 中填入当前主题的评论 DIV（使用jQuery选择器）和在 `新评论DIV元素` 中填入当前主题的评论 DIV 的 id（只可是DIV的id）。
+
+## 启用 Gitment 评论
+1. 在每次新发文章之后，在文章页面内使用注册 Application 的 Github ID 登陆，登陆后将看到 `Initialize Comments` 字样的按钮，点击启用。（有时会刷不出来，刷新一下页面即可）
